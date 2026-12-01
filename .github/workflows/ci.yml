@@ -46,7 +46,7 @@ jobs:
       - name: Run pytest
         run: |
           mkdir -p test-results
-          pytest -m unit \
+          pytest tests/unit \
             --cov=app --cov=models --cov=database \
             --cov-report=term-missing \
             --cov-report=xml \
