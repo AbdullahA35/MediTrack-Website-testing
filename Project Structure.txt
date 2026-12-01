@@ -1,0 +1,52 @@
+MediTrack-Website/
+├── app.py
+├── database.py
+├── models.py
+├── requirements.txt
+├── requirements-dev.txt
+├── pytest.ini
+├── README.md
+├── TESTING.md
+├── docs/
+│   ├── ISSUE_PLAN.md
+│   └── KNOWN_ISSUES.md
+├── .github/
+│   └── workflows/
+│       ├── ci.yml
+│       └── ui-tests.yml
+├── Static/
+│   ├── style.css
+│   ├── script.js
+│   └── vendor/
+│       ├── bootstrap/
+│       └── fontawesome/
+├── templates/
+│   ├── base.html
+│   ├── login.html
+│   ├── signup.html
+│   ├── dashboard.html
+│   ├── add_medicine.html
+│   ├── edit_medicine.html
+│   ├── medicines.html
+│   ├── sell_medicine.html
+│   ├── sales.html
+│   ├── transactions.html
+│   └── expired_medicines.html
+└── tests/
+    ├── conftest.py
+    ├── helpers.py
+    ├── unit/
+    └── ui/
+        ├── conftest.py
+        ├── server.py
+        ├── test_user_workflows.py
+        ├── test_reports_and_alerts.py
+        └── pages/
+            ├── __init__.py
+            ├── auth.py
+            ├── base.py
+            ├── dashboard.py
+            ├── expired_medicines.py
+            ├── medicines.py
+            ├── sales.py
+            └── transactions.py
