@@ -20,6 +20,7 @@ from tests.ui.pages import LoginPage
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
 
+
 @pytest.fixture
 def app_server(tmp_path, request):
     """Start a fresh app process backed by a per-test temporary SQLite file."""
